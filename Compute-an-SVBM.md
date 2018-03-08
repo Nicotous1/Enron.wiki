@@ -1,4 +1,4 @@
-The SVBM is an algorithm develop by Pierre Latouche.
+The SVBM is an algorithm developed by Pierre Latouche.
 You can find his paper here.
 
 For example, you want to study an HofWig network.<br>
