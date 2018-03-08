@@ -3,12 +3,12 @@ You can find his paper here.
 
 For example, you want to study an HofWig network.<br>
 ## Generate your network
-Let's generate it :
+Let's generate it.
 ```python
 net = HofWig_SBM(200,4)
 ```
 
-To see your network you can plot it :
+To see your network you can plot it.
 ```python
 net.plot()
 ```
@@ -27,8 +27,7 @@ s.run(Q_min = 2, Q_max = 8)
 ```
 With more than 500 persons this can take a while.<br>
 
-It's time to choose the best Q with the Llbm criteria.<br>
-To choose plot the lower bound for each Q.<br>
+To choose the best Q, plot the Llbm criteria.<br>
 ```python
 s.plot_lower_bound()
 ```
