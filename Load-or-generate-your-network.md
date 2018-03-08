@@ -1,4 +1,4 @@
-A SBM network class load or generate your adjacency matrix.
+A SBM network class loads or generates your adjacency matrix.
 There are four types of network :
 * Raw_SBM
 * CSV_SBM
