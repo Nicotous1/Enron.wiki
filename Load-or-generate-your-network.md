@@ -1,5 +1,3 @@
-# Load or generate your network
-
 A SBM network class load or generate your adjacency matrix.
 There are four types of network :
 * Raw_SBM
