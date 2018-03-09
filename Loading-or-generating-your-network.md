@@ -7,7 +7,7 @@ There are four types of network :
 
 ## Load your network
 ### Raw_SBM
-The simplest class of all. Just give it your adjacency matrix (X) :<br>
+The simpliest class of all. Just give it your adjacency matrix (X) :<br>
 ```python
 network = Raw_SBM(X)
 ```
