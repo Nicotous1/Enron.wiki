@@ -1,4 +1,4 @@
-A SBM network class loads or generates your adjacency matrix.
+An SBM network class loads or generates your adjacency matrix.
 There are four types of network :
 * Raw_SBM
 * CSV_SBM
@@ -14,15 +14,15 @@ network = Raw_SBM(X)
 All others classes inherit Raw_SBM methods.
 
 ### CSV_SBM
-This class is just an helper if you want to load a adjacency matrix stored in a csv file.<br>
+This class is just an helper if you want to load an adjacency matrix stored in a csv file.<br>
 ```python
 path_file = "adjacency_matrix.csv" #The path of your file
 network = CSV_SBM(path_file)
 ```
 ## Generate your network
-This classes inherit Raw_SBM.
+This classes inherits Raw_SBM.
 ### HofWig_SBM
-This class generate an Hofman and Wiggins (2008) network.
+This class generates an Hofman and Wiggins (2008) network.
 It takes 4 parameters :
 * n = number of persons
 * Q = number of class
@@ -36,7 +36,7 @@ network = HofWig_SBM(n, Q, alpha = None, p_epsilon = 0.1, p_lambda = 0.9)
 ```
 
 ### Hub_SBM
-This class inherit HofWig_SBM. It just add a class of hub individuals. This hubs connects to everyone with probability lambda.
+This class inherits HofWig_SBM. It just add a class of hub individuals. This hubs connect to everyone with probability lambda.
 
 ```python
 n, Q = 100, 3
