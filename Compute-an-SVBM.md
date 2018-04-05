@@ -41,7 +41,9 @@ s.plot_matrix(q)
 
 To have specific info.<br>
 ```python
-s.get(4)
+infos = s.get(4)
+infos["alpha"]
+infos["pi"]
 ```
 
 
