@@ -39,4 +39,9 @@ q = 4
 s.plot_matrix(q)
 ```
 
+To have specific info.<br>
+```python
+s.get(4)
+```
+
 
